@@ -1109,5 +1109,49 @@
   "valor_nuevo": "55",
   "motivo": "3 operaciones añadidas (ninguna nueva del 16 al 26-nov aparte de las ya cargadas el 19 y el 23); ninguna verificación pendiente: no queda ninguna con \"enlace por añadir\" y la cuota semanal ya se cubrió el 23-nov",
   "fuente": "Revisión del 26-nov-2026"
+ },
+ {
+  "id": "A102",
+  "fecha": "2026-11-30",
+  "entidad": "Scatolificio del Garda → Graphi Red y Meraki Packaging",
+  "tipo": "Nuevo",
+  "campo": "Operación",
+  "valor_anterior": "",
+  "valor_nuevo": "id 56 (2026-09)",
+  "motivo": "Operación de 2026 que no estaba en la base: una familia catalana del packaging auxiliar (Porcel, Les Borges del Camp) vende la mayoría a un comprador italiano controlado por un fondo y se queda como minoritaria",
+  "fuente": "https://www.alimarket.es/envase/noticia_amp/430801/scatolificio-del-garda-desembarca-en-espana-con-una-doble-adquisicion"
+ },
+ {
+  "id": "A103",
+  "fecha": "2026-11-30",
+  "entidad": "Cerealis → Negocio de pasta de Cerealto",
+  "tipo": "Nuevo",
+  "campo": "Operación",
+  "valor_anterior": "",
+  "valor_nuevo": "id 57 (2026-02)",
+  "motivo": "Operación de 2026 que no estaba en la base: un grupo portugués compra a dos fondos una fábrica de pasta de unos 100 M€ en Palencia",
+  "fuente": "https://www.gamaconsumer.com/spain-cerealto-sells-pasta-business-cerealis/"
+ },
+ {
+  "id": "A104",
+  "fecha": "2026-11-30",
+  "entidad": "Lappí → Alempack",
+  "tipo": "Nuevo",
+  "campo": "Operación",
+  "valor_anterior": "",
+  "valor_nuevo": "id 58 (2026-07)",
+  "motivo": "Operación de 2026 que no estaba en la base: un fabricante español de envase flexible compra un competidor portugués",
+  "fuente": "https://www.alimarket.es/envase/noticia_amp/429074/lappi-refuerza-su-posicionamiento-en-packaging-flexible-con-la-compra-de-alempack"
+ },
+ {
+  "id": "A105",
+  "fecha": "2026-11-30",
+  "entidad": "Biblioteca de precedentes",
+  "tipo": "Base",
+  "campo": "Nº operaciones",
+  "valor_anterior": "55",
+  "valor_nuevo": "58",
+  "motivo": "3 operaciones de 2026 que faltaban; ninguna operación nueva del 20 al 30-nov (revisados Alimarket, just-food, Financial Food, Food Retail, Retail Actual, ON Economia y Ara). Sin verificaciones pendientes: no queda ninguna con \"enlace por añadir\" ni de confianza Baja, así que no se borra ninguna",
+  "fuente": "Revisión del 30-nov-2026"
  }
 ]
