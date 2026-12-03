@@ -24,7 +24,7 @@
   "hueco": "Más marcas regionales de café premium para horeca",
   "perfil_target": "Tostador familiar regional de 10–50 M€, fuerte en hostelería",
   "ticket": "10–50 M€ ventas",
-  "senales": "2ª o 3ª generación al frente; marcas regionales con cuota en horeca; oct-2026: lleva Café Saula a toda España en hostelería premium; nov-2026: negocia fusionar su negocio lácteo con Lactogal (Leche Celta), lo que dejaría café y agua como núcleo del grupo",
+  "senales": "2ª o 3ª generación al frente; marcas regionales con cuota en horeca; oct-2026: lleva Café Saula a toda España en hostelería premium; nov-2026: negocia fusionar su negocio lácteo con Lactogal (Leche Celta), lo que dejaría café y agua como núcleo del grupo; nov-2026: sociedad conjunta con Super Bock para vender en España su agua con gas Pedras con la red de hostelería de Pascual (Qualianza)",
   "solidez": "Alta",
   "fuente": "https://forbes.es/economia/902209/pascual-aspira-a-los-1-000-millones-en-2027-y-avanza-compras-para-crecer-en-cafe-hidratacion-e-internacional/",
   "alias_deals": "Pascual"
@@ -94,7 +94,7 @@
   "respaldo": "Familia Vall",
   "tipo": "Industrial nacional",
   "sede": "Lleida",
-  "tamano": "Compras de Agroalimentaria Chico (Aranda de Duero, jul-2025; integración porcina con 140 granjas), Julián Martín y La Selva",
+  "tamano": "Compras de Agroalimentaria Chico (Aranda de Duero, jul-2025; integración porcina con 140 granjas) y Julián Martín; 20% de Joaquim Albertí (Embotits La Selva, Campllong, ~100 M€ de ventas) por ampliación de capital en may-2026",
   "patron": "Vertical y horizontal: integración porcina y elaborados",
   "hueco": "Despiece y elaborados para completar la cadena porcina",
   "perfil_target": "Sala de despiece o elaborador cárnico de 20–100 M€",
@@ -124,12 +124,12 @@
   "respaldo": "Familia Juan",
   "tipo": "Industrial nacional",
   "sede": "Gandia (Valencia)",
-  "tamano": "Acuerdo para comprar a Adam Foods (Barcelona) la marca Panrico y su planta de Gulpilhares (Portugal); Panrico facturó 23,8 M€ en 2025",
+  "tamano": "761 M€ de ventas en 2025 (+9%), más de 4.000 empleados y plantas en España, Francia, Portugal y Argelia. Acuerdo para comprar a Adam Foods (Barcelona) la marca Panrico y su planta de Gulpilhares (Portugal); Panrico facturó 23,8 M€ en 2025",
   "patron": "Horizontal: bollería y pan envasado de marca",
   "hueco": "Marcas históricas de pan y dulce envasado con planta propia",
   "perfil_target": "Galletera o bollera de marca de 10–40 M€",
   "ticket": "10–40 M€ ventas",
-  "senales": "Marcas históricas con dueños que buscan salida",
+  "senales": "Marcas históricas con dueños que buscan salida; nov-2026: relevo generacional, Carlos Juan (hijo) sustituye a Rafael Juan como consejero delegado y prioriza crecer fuera desde la nueva planta de Francia",
   "solidez": "Media",
   "fuente": "https://www.just-food.com/newsletters/vicky-foods-to-buy-panrico",
   "alias_deals": "Vicky Foods"
@@ -139,14 +139,14 @@
   "respaldo": null,
   "tipo": "Industrial nacional",
   "sede": "La Rioja",
-  "tamano": "Compras de Tortillas a tu Gusto y Casual Food (Ñaming) en 2026",
+  "tamano": "Unos 450 M€ de ventas y más de 1.300 empleados; compras de Tortillas a tu Gusto (Ólvega, Soria; may-2026) y Grupo Ñaming (sándwiches y ultrafrescos; jul-2026, a Green Arrow y Unigrains)",
   "patron": "Horizontal: platos preparados y tortillas",
   "hueco": "Elaboradores de platos preparados refrigerados",
   "perfil_target": "Fabricante de platos preparados de 10–40 M€",
   "ticket": "10–40 M€ ventas",
   "senales": "Salidas de fondos y fundadores de comida preparada",
   "solidez": "Media-alta",
-  "fuente": "pendiente",
+  "fuente": "https://www.alimarket.es/alimentacion/noticia_amp/428677/palacios-suma-musculo-productivo-y-variedad-de-surtido-en-soluciones-refrigeradas-con-la-compra-de-grupo-naming",
   "alias_deals": "Palacios"
  },
  {
@@ -154,14 +154,14 @@
   "respaldo": "Unigrains (Francia)",
   "tipo": "Fondo PE (entrada)",
   "sede": "Madrid",
-  "tamano": "Minoritaria en Haricaman (2026); salida de Casual Food (Ñaming) vendida a Palacios",
+  "tamano": "Minoritaria en Haricaman (Toledo, jul-2026); salida de Grupo Ñaming, vendido a Palacios en jul-2026",
   "patron": "Financiera: minorías en agroalimentarias familiares",
   "hueco": "Empresas familiares que quieren socio financiero sin perder el control",
   "perfil_target": "Agroalimentaria familiar de 15–80 M€ con plan de crecimiento",
   "ticket": "15–80 M€ ventas",
   "senales": "Necesidad de capital para crecer o reordenar el accionariado",
   "solidez": "Media",
-  "fuente": "pendiente",
+  "fuente": "https://www.alimarket.es/alimentacion/noticia_amp/429718/haricaman-da-entrada-a-unigrains-para-respaldar-con-mayor-solidez-sus-planes-de-inversion-y-desarrollo",
   "alias_deals": "Unigrains"
  },
  {
@@ -193,5 +193,20 @@
   "solidez": "Media",
   "fuente": "https://www.alimarket.es/alimentacion/noticia_amp/430872/mahou-san-miguel-impulsa-su-negocio-de-cafe-con-la-adquisicion-de--la-flor-del-cafe--y--gran-cafe-royale-",
   "alias_deals": "Mahou"
+ },
+ {
+  "comprador": "Noel Alimentaria",
+  "respaldo": "Familia Boix",
+  "tipo": "Industrial nacional",
+  "sede": "Sant Joan les Fonts (Girona)",
+  "tamano": "Más de 700 M€ de ingresos en 2025; 25% de Garrudo Benito (Piedrahíta, Ávila; oct-2025), con plan para llegar al 50% en 2028",
+  "patron": "Horizontal: entradas progresivas y minoritarias en elaboradores cárnicos familiares que le dan producto (ibérico)",
+  "hueco": "Ibérico y especialidades cárnicas que no fabrica",
+  "perfil_target": "Elaborador cárnico familiar con producto diferenciado y la familia en la gestión",
+  "ticket": "n.d. (una sola operación, sin importe)",
+  "senales": "Familias que buscan socio industrial sin vender de golpe",
+  "solidez": "Media-baja",
+  "fuente": "https://www.interempresas.net/Industria-Carnica/609776-Noel-adquiere-el-25-por-ciento-de-Garrudo-Benito-y-refuerza-su-presencia-en-el-iberico.html",
+  "alias_deals": "Noel"
  }
 ]
