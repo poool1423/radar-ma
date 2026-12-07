@@ -1252,5 +1252,104 @@
   "valor_nuevo": "59",
   "motivo": "1 operación catalana que faltaba (MaserGrup/Costa Concentrados, 2023). Ninguna operación nueva del 23-nov al 3-dic (revisados Alimarket alimentación y envase, Food Retail, Financial Food, Retail Actual, just-food, capital-riesgo.es, Albia IMAP semana 45, Crónica Global y Ara). Descartadas: Interóleo/Mureda (entrada como socio comercializador, no compra), Pascual–Super Bock y Torres–xExprimir (sociedades conjuntas), Vermuts Miró/Perucchi (2025, concursal, 1,7 M€). Sin verificaciones pendientes: no queda ninguna con \"enlace por añadir\" ni de confianza Baja",
   "fuente": "Revisión del 3-dic-2026"
+ },
+ {
+  "id": "A115",
+  "fecha": "2026-12-07",
+  "entidad": "Grupo Embajadores → Embotits Nieto",
+  "tipo": "Nuevo",
+  "campo": "Operación",
+  "valor_anterior": "",
+  "valor_nuevo": "id 60 (2026-12)",
+  "motivo": "Operación nueva (4-dic-2026): un grupo cárnico vasco compra el 100% de un elaborador familiar de Montmeló de 7 M€. Comparable pequeño para Masoliver",
+  "fuente": "https://www.alimarket.es/alimentacion/noticia_amp/435526/grupo-embajadores-avanza-en-su-diversificacion-con-la-adquisicion-de-embotits-nieto"
+ },
+ {
+  "id": "A116",
+  "fecha": "2026-12-07",
+  "entidad": "Impact Bridge → Airos Delicatessen (con Esgir)",
+  "tipo": "Nuevo",
+  "campo": "Operación",
+  "valor_anterior": "",
+  "valor_nuevo": "id 61 (2026-09)",
+  "motivo": "Operación catalana de 2026 que no estaba en la base: un fondo toma la mayoría de una panadería sin gluten de Martorell y la usa de plataforma",
+  "fuente": "https://theobjective.com/economia/2026-09-09/impact-bridge-airos-sin-gluten/"
+ },
+ {
+  "id": "A117",
+  "fecha": "2026-12-07",
+  "entidad": "Costa Food Group → Esfosa",
+  "tipo": "Nuevo",
+  "campo": "Operación",
+  "valor_anterior": "",
+  "valor_nuevo": "id 62 (2026-01)",
+  "motivo": "Operación catalana de 2026 que no estaba en la base: un comprador vigilado toma el control del mayor matadero de Cataluña. Confianza Media porque las fuentes no coinciden en el vendedor",
+  "fuente": "https://eurocarne.com/noticias/codigo/69736/kw/Movimientos+empresariales+entre+Costa+Food+Group+y+Grupo+Jorge"
+ },
+ {
+  "id": "A118",
+  "fecha": "2026-12-07",
+  "entidad": "Costa Food Group",
+  "tipo": "Dato",
+  "campo": "tamano",
+  "valor_anterior": "Integración porcina; marca Casademont (Girona) en el grupo; compró Juan Luna (Sollana, 56,5 M€) a Nazca Capital en ene-2022",
+  "valor_nuevo": "Unos 2.300 M€ de ingresos agregados. Integración porcina; marca Casademont (Girona) en el grupo; compró Juan Luna (Sollana, 56,5 M€) a Nazca Capital en ene-2022; ene-2026: sube al 78,95% de Esfosa (Vic), el mayor matadero de porcino de Cataluña; sep-2026: complejo agropecuario y frigorífico porcino en Paraguay (plan de más de 300 M$)",
+  "motivo": "Dos compras de 2026 que no figuraban en el perfil: Esfosa (Vic) y Paraguay",
+  "fuente": "https://eurocarne.com/noticias/codigo/69736/kw/Movimientos+empresariales+entre+Costa+Food+Group+y+Grupo+Jorge"
+ },
+ {
+  "id": "A119",
+  "fecha": "2026-12-07",
+  "entidad": "Fichas de empresa",
+  "tipo": "Dato",
+  "campo": "Costa Food Group",
+  "valor_anterior": "Integración porcina; marca Casademont (Girona) en el grupo; compró Juan Luna (56,5 M€) en 2022|Busca: Embutidor o elaborador cárnico de 10–50 M€",
+  "valor_nuevo": "Unos 2.300 M€ de ingresos agregados; integración porcina; marca Casademont (Girona) en el grupo|Compró Juan Luna (56,5 M€) en 2022 y el control de Esfosa (Vic) en ene-2026; en sep-2026, un complejo porcino en Paraguay|Busca: Embutidor o elaborador cárnico de 10–50 M€",
+  "motivo": "Compras de 2026 añadidas a la ficha",
+  "fuente": "https://www.laprensaparaguay.com/2026/09/30/costa-food-group-concreta-una-historica-adquisicion-agroindustrial-y-de-produccion-porcina-en-paraguay/"
+ },
+ {
+  "id": "A120",
+  "fecha": "2026-12-07",
+  "entidad": "Costa Food Group → Embotits Masoliver",
+  "tipo": "Dato",
+  "campo": "precedentes",
+  "valor_anterior": "Grupo Costa/Juan Luna (ene-2022, Sollana, 56,5 M€, comprada a Nazca Capital). Casademont dentro de Costa Food Group.",
+  "valor_nuevo": "Grupo Costa/Juan Luna (ene-2022, Sollana, 56,5 M€, comprada a Nazca Capital). Casademont dentro de Costa Food Group. Grupo Costa/Esfosa (ene-2026, Vic): control del mayor matadero de Cataluña.",
+  "motivo": "Esfosa confirma que Costa compra en Cataluña. No cambia pts_precedentes (sigue en 1): es un matadero, no un embutidor",
+  "fuente": "https://eurocarne.com/noticias/codigo/69736/kw/Movimientos+empresariales+entre+Costa+Food+Group+y+Grupo+Jorge"
+ },
+ {
+  "id": "A121",
+  "fecha": "2026-12-07",
+  "entidad": "Costa Food Group → Embotits Masoliver",
+  "tipo": "Dato",
+  "campo": "por_que",
+  "valor_anterior": "Encaje 3: mismo producto y misma comarca que Casademont. Precedentes 1: una compra conocida (Juan Luna). Capacidad 2: grupo porcino grande.",
+  "valor_nuevo": "Encaje 3: mismo producto y misma comarca que Casademont. Precedentes 1: una sola compra de embutidos conocida (Juan Luna); Esfosa (Vic, 2026) es un matadero, aunque confirma su apetito en Cataluña. Capacidad 2: grupo porcino de unos 2.300 M€.",
+  "motivo": "Texto actualizado con Esfosa y el tamaño del grupo; la puntuación no cambia",
+  "fuente": "https://eurocarne.com/noticias/codigo/69736/kw/Movimientos+empresariales+entre+Costa+Food+Group+y+Grupo+Jorge"
+ },
+ {
+  "id": "A122",
+  "fecha": "2026-12-07",
+  "entidad": "Embotits Masoliver",
+  "tipo": "Dato",
+  "campo": "notas",
+  "valor_anterior": "Ventas aproximadas (~13 M€) deducidas de su posición en el ranking sectorial de elEconomista 2024. BORME: administrador único Daniel Bosch Gasulla desde 2015 (cargo renovado en 2020 y 2023); falta confirmar qué papel tienen Daniel y Ferran Bosch Masoliver.",
+  "valor_nuevo": "Ventas aproximadas (~13 M€) deducidas de su posición en el ranking sectorial de elEconomista 2024. BORME: administrador único Daniel Bosch Gasulla desde 2015 (cargo renovado en 2020 y 2023); falta confirmar qué papel tienen Daniel y Ferran Bosch Masoliver. Comparable: Grupo Embajadores compró el 100% de Embotits Nieto (Montmeló, 7,15 M€, fundada en 1961) en dic-2026 y los cuatro hermanos de la familia siguen en la gestión.",
+  "motivo": "Nueva venta de un embutidor familiar catalán pequeño. Sin señal propia: no cambia ningún pts_*",
+  "fuente": "https://www.alimarket.es/alimentacion/noticia_amp/435526/grupo-embajadores-avanza-en-su-diversificacion-con-la-adquisicion-de-embotits-nieto"
+ },
+ {
+  "id": "A123",
+  "fecha": "2026-12-07",
+  "entidad": "Biblioteca de precedentes",
+  "tipo": "Base",
+  "campo": "Nº operaciones",
+  "valor_anterior": "59",
+  "valor_nuevo": "62",
+  "motivo": "1 operación nueva (Embotits Nieto) y 2 operaciones catalanas de 2026 que faltaban (Airos, Esfosa). Revisados Alimarket (alimentación y envase), Food Retail, Financial Food, just-food, capital-riesgo.es, Albia IMAP, Crónica Global y Ara. Descartada: Baucells vende su nave de despiece de Vic (5,7 M€, comprador sin nombre; venta de activos). Sin verificaciones pendientes: no queda ninguna operación con \"enlace por añadir\" ni de confianza Baja. Targets: sin señales nuevas de venta ni de sucesión en los cinco",
+  "fuente": "Revisión del 7-dic-2026"
  }
 ]
