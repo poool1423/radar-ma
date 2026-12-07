@@ -24,8 +24,8 @@ portada = """
   <h1>¿Qué mercado quieres ver?</h1>
   <p class='portada-lede'>Parejas comprador → target, con sinergias, precedentes y una nota de solidez. Elige un sector.</p>
   <div class='portada-cards'>
-    <button type='button' class='portada-card' data-sector='it'><span class='pc-t'>IT y software B2B</span><span class='pc-s'>Software, integradores y ciberseguridad · toda España · se actualiza los lunes</span></button>
-    <button type='button' class='portada-card' data-sector='alimentacion'><span class='pc-t'>Alimentación y bebidas</span><span class='pc-s'>Industria familiar y auxiliar · Cataluña o toda España · se actualiza los martes</span></button>
+    <button type='button' class='portada-card' data-sector='it'><span class='pc-t'>IT y software B2B</span><span class='pc-s'>Software, integradores y ciberseguridad · toda España · se actualiza los lunes y jueves</span></button>
+    <button type='button' class='portada-card' data-sector='alimentacion'><span class='pc-t'>Alimentación y bebidas</span><span class='pc-s'>Industria familiar y auxiliar · Cataluña o toda España · se actualiza los lunes y jueves</span></button>
   </div>
   <p class='portada-pie'>Elaborado por Pol a partir de fuentes públicas y gratuitas. Hipótesis para validar, no recomendaciones de inversión.</p>
 </section>
@@ -39,7 +39,7 @@ bar = """<div id='site-bar' class='site-bar'>
 """
 aviso = ("<p class='site-aviso'>Radar de originación M&amp;A elaborado por Pol a partir de fuentes públicas y gratuitas. "
          "Las propuestas comprador → target son hipótesis propias para validar, no recomendaciones de inversión. "
-         "Datos actualizados cada <b>lunes</b>.</p>\n")
+         "Datos actualizados cada <b>lunes y jueves</b>.</p>\n")
 body = body.replace("  </header>\n", "  </header>\n  " + bar + "  " + aviso, 1)
 # Novedades de los últimos 7 días: solo en la pestaña Cambios, arriba
 i = body.index("id='cambios'")
