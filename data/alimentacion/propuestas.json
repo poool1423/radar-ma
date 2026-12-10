@@ -125,15 +125,15 @@
   "fecha_alta": "2026-11-08",
   "tesis": "Trapa, que crece rápido, compra marca premium (Amatller) y canal profesional para llegar a 100 M€ en 2027.",
   "sinergias": "Ingresos: marcas premium y turismo (Amatller) que Trapa no tiene. Costes: compra de cacao conjunta.",
-  "accionistas": "Grupo familiar palentino; la compra sumaría unos 20–40 M€ de ventas.",
+  "accionistas": "Grupo familiar palentino; la compra sumaría unos 35 M€ de ventas (Simón Coll, 2025), el 40% de lo que factura Trapa.",
   "procesos": "Integración comercial; Simón Coll mantiene su planta y su marca.",
   "precedentes": "Sin compras recientes publicadas de Europraline.",
-  "riesgo": "Sin precedentes de compra; cifras de Simón Coll solo por tramos.",
-  "siguiente_paso": "Sin coste: confirmar las cuentas de Simón Coll y el plan de Trapa.",
+  "riesgo": "Sin precedentes de compra; Simón Coll (~35 M€) está en lo alto del ticket de Trapa (85 M€ de ventas): necesitaría deuda o socio.",
+  "siguiente_paso": "Sin coste: pedir las cuentas de 2025 de Simón Coll al Registro Mercantil (margen y deuda) y confirmar el plan de Trapa.",
   "pts_encaje": 3,
   "pts_precedentes": 0,
   "pts_capacidad": 1,
-  "por_que": "Encaje 3: chocolate, mismo producto. Precedentes 0: no consta que haya comprado. Capacidad 1: 85 M€ de ventas, compra grande para su tamaño."
+  "por_que": "Encaje 3: chocolate, mismo producto. Precedentes 0: no consta que haya comprado. Capacidad 1: 85 M€ de ventas frente a unos 35 M€ del target, compra grande para su tamaño."
  },
  {
   "id": "A08",

@@ -1351,5 +1351,104 @@
   "valor_nuevo": "62",
   "motivo": "1 operación nueva (Embotits Nieto) y 2 operaciones catalanas de 2026 que faltaban (Airos, Esfosa). Revisados Alimarket (alimentación y envase), Food Retail, Financial Food, just-food, capital-riesgo.es, Albia IMAP, Crónica Global y Ara. Descartada: Baucells vende su nave de despiece de Vic (5,7 M€, comprador sin nombre; venta de activos). Sin verificaciones pendientes: no queda ninguna operación con \"enlace por añadir\" ni de confianza Baja. Targets: sin señales nuevas de venta ni de sucesión en los cinco",
   "fuente": "Revisión del 7-dic-2026"
+ },
+ {
+  "id": "A124",
+  "fecha": "2026-12-10",
+  "entidad": "Valsa Group → A Cociña de Lumai",
+  "tipo": "Nuevo",
+  "campo": "Operación",
+  "valor_anterior": "",
+  "valor_nuevo": "id 63 (2026-12)",
+  "motivo": "Operación nueva (3-dic-2026): una plataforma italiana de dos fondos compra la mayoría de un elaborador familiar gallego de pizza congelada (2ª generación, conserva una minoría)",
+  "fuente": "https://aksiasgr.com/valsa-group-controlled-by-aksia-and-px3-acquires-a-cocina-de-lumai-first-add-on-outside-italy/"
+ },
+ {
+  "id": "A125",
+  "fecha": "2026-12-10",
+  "entidad": "Nactarome → Doscadesa",
+  "tipo": "Nuevo",
+  "campo": "Operación",
+  "valor_anterior": "",
+  "valor_nuevo": "id 64 (2026-03)",
+  "motivo": "Operación de 2026 que no estaba en la base: un grupo italiano de ingredientes compra un fabricante murciano de especias y preparados cárnicos de 18,2 M€",
+  "fuente": "https://www.alimarket.es/alimentacion/noticia/423776/el-grupo-italiano-de-ingredientes-nactarome-gana-presencia-en-espana-con-la-compra-de-doscadesa"
+ },
+ {
+  "id": "A126",
+  "fecha": "2026-12-10",
+  "entidad": "Cotecnica → Life Pet Care",
+  "tipo": "Nuevo",
+  "campo": "Operación",
+  "valor_anterior": "",
+  "valor_nuevo": "id 65 (2026-08)",
+  "motivo": "Operación de 2026 que no estaba en la base: una cooperativa catalana (Bellpuig) compra un fabricante italiano de petfood de 40 M€",
+  "fuente": "https://www.viaempresa.cat/es/empresa/cotecnica-adquiere-life-pet-care-refuerza-expansion-europea-alimentacion-animal_2238833_102.html"
+ },
+ {
+  "id": "A127",
+  "fecha": "2026-12-10",
+  "entidad": "Chocolates Simón Coll",
+  "tipo": "Dato",
+  "campo": "ventas_dato",
+  "valor_anterior": "",
+  "valor_nuevo": "35 (2025, aprox.)",
+  "motivo": "Primera cifra de ventas publicada: unos 35 M€ en 2025 (antes solo el tramo 10–50 M€). Alimarket confirma más de 30 M€",
+  "fuente": "https://www.sweetpress.com/actualidad/chocolates-y-cacao/simon-coll-desembarca-en-la-capital-con-su-primera-tienda-MC19932943"
+ },
+ {
+  "id": "A128",
+  "fecha": "2026-12-10",
+  "entidad": "Chocolates Simón Coll",
+  "tipo": "Puntuación",
+  "campo": "pts_tamano",
+  "valor_anterior": "1",
+  "valor_nuevo": "2",
+  "motivo": "Ventas publicadas de ~35 M€, dentro del rango 10–75 M€",
+  "fuente": "https://www.alimarket.es/alimentacion/noticia/435516/chocolates-simon-coll-abre-su-novena-tienda-y-supera-los-30-m--de-facturacion"
+ },
+ {
+  "id": "A129",
+  "fecha": "2026-12-10",
+  "entidad": "Chocolates Simón Coll",
+  "tipo": "Puntuación",
+  "campo": "pts_datos",
+  "valor_anterior": "1",
+  "valor_nuevo": "2",
+  "motivo": "Ventas de 2025 publicadas y propiedad familiar verificada; la puntuación total pasa de 5 a 7 (prioridad media)",
+  "fuente": "https://www.sweetpress.com/actualidad/chocolates-y-cacao/simon-coll-desembarca-en-la-capital-con-su-primera-tienda-MC19932943"
+ },
+ {
+  "id": "A130",
+  "fecha": "2026-12-10",
+  "entidad": "Fichas de empresa",
+  "tipo": "Dato",
+  "campo": "Chocolates Simón Coll",
+  "valor_anterior": "Tramo de ventas 10–50 M€ y 100–500 empleados; ventas +17,45% en 2024|Marcas Simón Coll y Amatller|Exporta a EE. UU.|Familia chocolatera desde 1840",
+  "valor_nuevo": "Unos 35 M€ de ventas en 2025 (más de 30 M€ según Alimarket) y 100–500 empleados; ventas +17,45% en 2024|Marcas Simón Coll y Amatller; nueve tiendas propias (la última en Madrid, dic-2026)|Exporta a EE. UU.|Familia chocolatera desde 1840",
+  "motivo": "Ventas de 2025 publicadas y apertura de su novena tienda",
+  "fuente": "https://www.alimarket.es/alimentacion/noticia/435516/chocolates-simon-coll-abre-su-novena-tienda-y-supera-los-30-m--de-facturacion"
+ },
+ {
+  "id": "A131",
+  "fecha": "2026-12-10",
+  "entidad": "Europraline (Chocolates Trapa) → Chocolates Simón Coll",
+  "tipo": "Dato",
+  "campo": "accionistas / riesgo / siguiente_paso / por_que",
+  "valor_anterior": "Grupo familiar palentino; la compra sumaría unos 20–40 M€ de ventas. | Sin precedentes de compra; cifras de Simón Coll solo por tramos.",
+  "valor_nuevo": "Grupo familiar palentino; la compra sumaría unos 35 M€ de ventas (Simón Coll, 2025), el 40% de lo que factura Trapa. | Sin precedentes de compra; Simón Coll (~35 M€) está en lo alto del ticket de Trapa (85 M€ de ventas): necesitaría deuda o socio.",
+  "motivo": "Con la cifra de ventas publicada de Simón Coll (~35 M€) se concreta el tamaño de la compra; la solidez no cambia (capacidad sigue en 1)",
+  "fuente": "https://www.alimarket.es/alimentacion/noticia/435516/chocolates-simon-coll-abre-su-novena-tienda-y-supera-los-30-m--de-facturacion"
+ },
+ {
+  "id": "A132",
+  "fecha": "2026-12-10",
+  "entidad": "Biblioteca de precedentes",
+  "tipo": "Base",
+  "campo": "Nº operaciones",
+  "valor_anterior": "62",
+  "valor_nuevo": "65",
+  "motivo": "1 operación nueva (Valsa/A Cociña de Lumai) y 2 de 2026 que faltaban (Nactarome/Doscadesa, Cotecnica/Life Pet Care). Revisados del 4 al 10-dic: Alimarket (alimentación y envase), Food Retail, Financial Food, just-food, Dealroom, capital-riesgo.es, Albia IMAP, Via Empresa y ON Economia. Descartadas: Investindustrial/Colimatic y Saccardo (targets italianos), HL Display/Topglobal (display de tienda, fuera del perímetro), HD Covalco (un supermercado) y Lafuente (target sin nombre). Sin verificaciones pendientes: no queda ninguna operación con \"enlace por añadir\" ni de confianza Baja. Targets: sin señales de venta ni de sucesión; no se añaden targets nuevos esta semana. BORME no revisado en esta pasada",
+  "fuente": "Revisión del 10-dic-2026"
  }
 ]
