@@ -1450,5 +1450,38 @@
   "valor_nuevo": "65",
   "motivo": "1 operación nueva (Valsa/A Cociña de Lumai) y 2 de 2026 que faltaban (Nactarome/Doscadesa, Cotecnica/Life Pet Care). Revisados del 4 al 10-dic: Alimarket (alimentación y envase), Food Retail, Financial Food, just-food, Dealroom, capital-riesgo.es, Albia IMAP, Via Empresa y ON Economia. Descartadas: Investindustrial/Colimatic y Saccardo (targets italianos), HL Display/Topglobal (display de tienda, fuera del perímetro), HD Covalco (un supermercado) y Lafuente (target sin nombre). Sin verificaciones pendientes: no queda ninguna operación con \"enlace por añadir\" ni de confianza Baja. Targets: sin señales de venta ni de sucesión; no se añaden targets nuevos esta semana. BORME no revisado en esta pasada",
   "fuente": "Revisión del 10-dic-2026"
+ },
+ {
+  "id": "A133",
+  "fecha": "2026-12-14",
+  "entidad": "Importaco → Mineraqua",
+  "tipo": "Nuevo",
+  "campo": "Operación",
+  "valor_anterior": "",
+  "valor_nuevo": "id 66 (2026-11)",
+  "motivo": "Operación de 2026 que no estaba en la base: el grupo valenciano compra la embotelladora riojana de Peñaclara y San Millán (23-nov-2026). Confianza Media: sin precio, porcentaje, ventas ni vendedores",
+  "fuente": "https://www.democrata.es/agricultura-alimentacion/importaco-compra-mineraqua-y-consolida-su-liderazgo-en-agua-mineral/"
+ },
+ {
+  "id": "A134",
+  "fecha": "2026-12-14",
+  "entidad": "Costa Food Group",
+  "tipo": "Señal",
+  "campo": "senales",
+  "valor_anterior": "Familias del clúster cárnico de Girona sin relevo",
+  "valor_nuevo": "Familias del clúster cárnico de Girona sin relevo; dic-2026: la familia Costa toma un 12% de Restaurant Brands Europe (Burger King y Popeyes) en el consorcio que compra la cadena a Cinven (cierre previsto en el 1T-2027): la familia también invierte fuera del cárnico",
+  "motivo": "La familia Costa entra con un 12% en el consorcio que compra Burger King España y Portugal a Cinven (9-dic-2026). Es restauración, fuera del perímetro, así que no cuenta como operación; se anota porque muestra dónde pone capital la familia dueña de un comprador vigilado",
+  "fuente": "https://www.foodretail.es/horeca/restauracion-organizada/gregorio-jimenez-rbe-peninsula-capital-y-las-familias-galan-y-costa-food-compran-burger-king-a-cinven.html"
+ },
+ {
+  "id": "A135",
+  "fecha": "2026-12-14",
+  "entidad": "Biblioteca de precedentes",
+  "tipo": "Base",
+  "campo": "Nº operaciones",
+  "valor_anterior": "65",
+  "valor_nuevo": "66",
+  "motivo": "Ninguna operación nueva del 7 al 14-dic-2026 en el perímetro; se añade 1 de nov-2026 que faltaba (Importaco/Mineraqua). Revisados: Alimarket (alimentación y envase), Food Retail, Financial Food, just-food, capital-riesgo.es, Albia IMAP y M&A Weekly (semanas 47 y 48; la 49 aún no está indexada), Demócrata, Crónica Global (alimentación y empresa familiar), Crónica Vasca y Interempresas. Descartadas: familias Costa y Galán/Peninsula/Burger King (restauración), Zeus Packaging/Koex (feb-2026, packaging de lujo y retail, fuera del perímetro), Palladium/Abadía San Quirce (oct-2026, paquete de acciones sin porcentaje ni cifras), Vall Companys/ibérico (feb-2026, target sin nombre), Ebro/Bertagni (ene-2026, compra de minoritarios en Italia). Sin verificaciones pendientes: no queda ninguna operación con \"enlace por añadir\" ni de confianza Baja. Targets: sin noticias de venta, sucesión ni resultados nuevos; BORME no consultado (librebor y empresia no responden). No se añaden targets nuevos (el candidato revisado, Embotits Salgot de Aiguafreda, facturaba unos 10 M€ en 2023, en el límite del rango y sin cifra reciente)",
+  "fuente": "Revisión del 14-dic-2026"
  }
 ]
