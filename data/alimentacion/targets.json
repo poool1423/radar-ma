@@ -4,18 +4,18 @@
   "sede": "Vilafranca del Penedès (Barcelona)",
   "comunidad": "Cataluña",
   "subsector": "Café (tostador, hostelería premium)",
-  "ventas_dato": 37,
-  "anio_dato": "(sin fecha)",
+  "ventas_dato": 35.1,
+  "anio_dato": 2025,
   "empleados": 225,
-  "propiedad": "Familia Novell: 2ª generación (tres hijos al frente); el fundador está jubilado",
+  "propiedad": "Familia Novell: consejo formado por el fundador, Ramon Novell Vivo (presidente), M. Dolores Pujadas y los tres hijos; Ramon Josep Novell Pujadas, consejero delegado",
   "senal": "Moderada: 2ª generación consolidada; su comprador natural (Pascual) acaba de comprar al vecino Café Saula",
   "compradores": "Pascual, Mahou San Miguel, Delta Cafés, Unigrains Iberia",
   "pts_tamano": 2,
   "pts_compradores": 3,
   "pts_senal": 1,
-  "pts_datos": 1,
-  "fuente": "https://www.cio.com/article/2087755/cafes-novell-se-apoya-en-la-digitalizacion-para-incrementar-sus-ventas-y-su-presencia-en-el-canal-horeca.html",
-  "notas": "La fuente no fecha las cifras (37 M€ y 225 empleados): por eso datos 1. elEconomista la sitúa en el puesto 15 del sector café (CNAE 1083), por debajo del 10.º (38,5 M€): encaja con unos 37 M€."
+  "pts_datos": 2,
+  "fuente": "https://ranking-empresas.eleconomista.es/sector-1083.html",
+  "notas": "Ventas de 35,1 M€ en 2025 (ranking elEconomista, puesto 7 del sector café, CNAE 1083; sociedad Cafès Novell SA, sin consolidar filiales). Los 225 empleados vienen de CIO España, sin fecha. La misma fuente daba 37 M€, también sin fecha: no se puede saber si las ventas han bajado. BORME (vía Infonif): consejo familiar renovado en mar-2024; último acto, cambio de auditor en ene-2026. En sep-2026 abrió en Vilafranca un centro de visitas (Coffee Experience)."
  },
  {
   "empresa": "Sala d'Especejament J. Sagué",
@@ -24,7 +24,7 @@
   "subsector": "Despiece porcino",
   "ventas_dato": 48.6,
   "anio_dato": 2024,
-  "empleados": null,
+  "empleados": 40,
   "propiedad": "Administrador único: Isaac Brusi Estebanell desde dic-2017 (sustituyó a José Sagué Espinet); accionistas por confirmar",
   "senal": "Sin señal pública",
   "compradores": "Vall Companys, Costa Food Group, Noel, Veturia",
@@ -33,7 +33,7 @@
   "pts_senal": 0,
   "pts_datos": 1,
   "fuente": "https://ranking-empresas.eleconomista.es/SALA-ESPECEJAMENT-J-SAGUE.html",
-  "notas": "Ventas de 48,6 M€ (ranking elEconomista 2024). BORME: el fundador dejó la administración en 2017 y en 2020 hubo una pequeña ampliación de capital y de objeto social. No se sabe si la familia Sagué sigue en el capital ni si es empresa familiar: señal en 0 hasta confirmarlo con las cuentas."
+  "notas": "Ventas de 48,6 M€ (ranking elEconomista 2024). BORME: el fundador dejó la administración en 2017 y en 2020 hubo una pequeña ampliación de capital y de objeto social. No se sabe si la familia Sagué sigue en el capital ni si es empresa familiar: señal en 0 hasta confirmarlo con las cuentas. Ventas +29,4% en 2023 y +19,8% en 2024 y 40 empleados (eInforma). Sin actos en el BORME desde dic-2023 (cambio de auditor); no consta socio único."
  },
  {
   "empresa": "Chocolates Simón Coll",
@@ -51,25 +51,25 @@
   "pts_senal": 1,
   "pts_datos": 2,
   "fuente": "https://www.sweetpress.com/actualidad/chocolates-y-cacao/simon-coll-desembarca-en-la-capital-con-su-primera-tienda-MC19932943",
-  "notas": "Ventas de 2025 publicadas en cifra redonda: \"cercana a los 35 M€\" (Sweetpress, abr-2026) y \"más de 30 M€\" (Alimarket, 4-dic-2026, al abrir su novena tienda, en Madrid); se toma 35. Plantilla: solo el tramo de 100–500 empleados (se mantiene 150 como supuesto). elEconomista: ventas +17,45% en 2024 y puesto 34 del sector CNAE 1082. Propiedad familiar (6ª generación) verificada en ACCIÓ."
+  "notas": "Ventas de 2025 publicadas en cifra redonda: \"cercana a los 35 M€\" (Sweetpress, abr-2026) y \"más de 30 M€\" (Alimarket, 4-dic-2026, al abrir su novena tienda, en Madrid); se toma 35. Plantilla: solo el tramo de 100–500 empleados (se mantiene 150 como supuesto). elEconomista: ventas +17,45% en 2024 y puesto 34 del sector CNAE 1082. Propiedad familiar (6ª generación) verificada en ACCIÓ. BORME (vía Infonif, 17-dic-2026): administrador único Francisco Javier Coll Rosell desde 2017, renovado en 2022; último acto, auditor en mar-2025."
  },
  {
   "empresa": "Embotits Masoliver",
   "sede": "La Vall d'en Bas (Girona)",
   "comunidad": "Cataluña",
   "subsector": "Embutidos y grasas de cerdo",
-  "ventas_dato": 13,
-  "anio_dato": "2024 (aprox.)",
-  "empleados": null,
-  "propiedad": "Familia Masoliver–Bosch: relevo hecho en 2015 (Daniel y Ferran Bosch Masoliver)",
-  "senal": "Débil: el relevo ya se hizo; empresa pequeña en un clúster que se consolida",
+  "ventas_dato": 4,
+  "anio_dato": "2025 (aprox.)",
+  "empleados": 11,
+  "propiedad": "Familia Masoliver–Bosch: administrador único Daniel Bosch Gasulla desde 2015; Ferran Bosch Masoliver, apoderado desde 2006",
+  "senal": "Débil: ventas en caída libre (−43% en 2024 y −70,6% en 2025) sin causa publicada; no consta proceso de venta",
   "compradores": "Veturia Meat Group, Costa Food Group, Noel",
-  "pts_tamano": 1,
+  "pts_tamano": 0,
   "pts_compradores": 2,
   "pts_senal": 1,
   "pts_datos": 1,
   "fuente": "https://ranking-empresas.eleconomista.es/EMBOTITS-MASOLIVER.html",
-  "notas": "Ventas aproximadas (~13 M€) deducidas de su posición en el ranking sectorial de elEconomista 2024. BORME: administrador único Daniel Bosch Gasulla desde 2015 (cargo renovado en 2020 y 2023); falta confirmar qué papel tienen Daniel y Ferran Bosch Masoliver. Comparable: Grupo Embajadores compró el 100% de Embotits Nieto (Montmeló, 7,15 M€, fundada en 1961) en dic-2026 y los cuatro hermanos de la familia siguen en la gestión."
+  "notas": "Fuera del rango del radar: ventas de 2025 en el tramo 3–6 M€ (Empresite/elEconomista), −70,6% sobre 2024, que ya había caído un 43%; puesto 192 de su sector (97 un año antes). Los ~4 M€ son una estimación: ~13 M€ de 2024 menos esa caída. 11 empleados en 2025, los mismos que en 2024: la plantilla no acompaña a la caída, así que podría ser un cambio de perímetro o de actividad (hipótesis sin confirmar; la familia tiene otra sociedad, Embotits Masoliver-Bosch SL, con el mismo domicilio y objeto). BORME (vía Infonif): sin actos desde dic-2023. El \"relevo de 2015\" es dudoso: quien quedó como administrador único fue Daniel Bosch Gasulla, que ya lo era con Rosa Masoliver Pons desde 2005; no consta ningún hijo como administrador. Comparables: Embotits Nieto (Montmeló, 7,15 M€, dic-2026) y Embutidos Ortiz (Navarrete, 100%, feb-2026)."
  },
  {
   "empresa": "Trias Galetes-Biscuits",
@@ -79,14 +79,14 @@
   "ventas_dato": null,
   "anio_dato": null,
   "empleados": null,
-  "propiedad": "Familia Trias (empresa de 1908)",
+  "propiedad": "Familia Trias (empresa de 1908): socio y administrador único, Holding Gentrias SL (reelegido en oct-2026)",
   "senal": "Débil: empresa centenaria sin noticias de venta",
   "compradores": "Vicky Foods, Gullón, Cerealto",
   "pts_tamano": 0,
   "pts_compradores": 2,
   "pts_senal": 1,
-  "pts_datos": 0,
+  "pts_datos": 1,
   "fuente": "https://ranking-empresas.eleconomista.es/TRIAS-GALETES-BISCUITS.html",
-  "notas": "Sin ventas públicas: hay que pedir las cuentas al Registro Mercantil. Comparable: Talde compró el 100% de la galletera Elgorriaga (Ávila, 13,7 M€) en nov-2026, así que también hay comprador financiero para galleteras pequeñas. Ojo: Cerealto, uno de sus compradores naturales, está en venta (Davidson Kempner, ~75%, estudia venderla a principios de 2027 por unos 600 M€ con deuda): mientras dure el proceso es difícil que compre; compradores sigue en 2 porque quedan Vicky Foods y Gullón."
+  "notas": "Sin ventas públicas, pero probablemente por debajo del rango de 10 M€: en 2024 ocupaba el puesto 57.181 del ranking nacional de elEconomista (ventas +8,04%), y una empresa en el puesto 52.862 del ranking de 2025 (Embotits Masoliver) está en el tramo de 3–6 M€. Es una deducción nuestra: se confirma con las cuentas del Registro Mercantil. Comparable: Talde compró el 100% de la galletera Elgorriaga (Ávila, 13,7 M€) en nov-2026, así que también hay comprador financiero para galleteras pequeñas. Ojo: Cerealto, uno de sus compradores naturales, está en venta (Davidson Kempner, ~75%, estudia venderla a principios de 2027 por unos 600 M€ con deuda): mientras dure el proceso es difícil que compre; compradores sigue en 2 porque quedan Vicky Foods y Gullón."
  }
 ]
